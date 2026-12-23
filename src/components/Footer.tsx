@@ -80,12 +80,17 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-xs text-emerald-100/55 sm:flex-row sm:items-center">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Owned and operated by{" "}
-            <strong className="text-emerald-100/80">{LEGAL_OWNER.name}</strong> ({LEGAL_OWNER.location} ·{" "}
+            © {new Date().getFullYear()} {SITE_DOMAIN}. This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-emerald-200 underline decoration-emerald-400/60 underline-offset-4 transition hover:text-emerald-300"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . Contact:{" "}
             <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-emerald-300">
               {LEGAL_OWNER.email}
             </a>
-            ).
           </p>
           <p>100% Independent Floor-Plan Fit Analysis</p>
         </div>
