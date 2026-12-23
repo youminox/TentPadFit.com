@@ -36,8 +36,7 @@ export default function AffiliateDisclosurePage() {
           Amazon.com) and the Amazon EU Associates Programme (Spain/Europe, Amazon.es).
         </p>
         <p>
-          When you click a sleeping pad, pad coupler, or camping accessory link marked with{" "}
-          <code>rel=&quot;nofollow sponsored&quot;</code> and make a purchase on Amazon, we may
+          When you click a sleeping pad, pad coupler, or camping accessory affiliate link and make a purchase on Amazon, we may
           receive a small referral fee at <strong>zero additional cost to you</strong>.
         </p>
 
